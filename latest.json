@@ -1,11 +1,11 @@
 {
-  "version": "0.10.0",
+  "version": "0.10.1",
   "shell": 2,
-  "notes": "A new look: refined medieval panels, item icons, and one tabbed menu for your pack, crafting, character, journal, map and settings.",
+  "notes": "Fixes mouse look getting stuck on drag-to-look.",
   "game": {
-    "url": "https://raw.githubusercontent.com/matthew0305-git/oakvale-releases/main/games/oakvale-0.10.0.html",
-    "sha256": "7ded97131789bd2e74932e15c5b0cc611aa0f8ee0bcfca53f42accc88cd924d7",
-    "size": 818857
+    "url": "https://raw.githubusercontent.com/matthew0305-git/oakvale-releases/main/games/oakvale-0.10.1.html",
+    "sha256": "41ca9d8250d2487d98bab72f0f6b9147fb242beb764aa0287957dc05a039744a",
+    "size": 819435
   },
   "page": "https://github.com/matthew0305-git/oakvale-releases"
 }
