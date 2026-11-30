@@ -1,11 +1,11 @@
 {
-  "version": "0.10.1",
+  "version": "0.11.0",
   "shell": 2,
-  "notes": "Fixes mouse look getting stuck on drag-to-look.",
+  "notes": "Phase 7: the Iron Fist siege, the wyvern, the Frozen Keep and Morvane the Pale, treasure maps, legendary fish, Bryn's trials and star-metal, and companions. Also fixes the story stalling after Gorran.",
   "game": {
-    "url": "https://raw.githubusercontent.com/matthew0305-git/oakvale-releases/main/games/oakvale-0.10.1.html",
-    "sha256": "41ca9d8250d2487d98bab72f0f6b9147fb242beb764aa0287957dc05a039744a",
-    "size": 819435
+    "url": "https://raw.githubusercontent.com/matthew0305-git/oakvale-releases/main/games/oakvale-0.11.0.html",
+    "sha256": "4da5a79db35d600397d5d775cdfca7059396e605b40e761f43e1f9c76ccafc65",
+    "size": 888014
   },
   "page": "https://github.com/matthew0305-git/oakvale-releases"
 }
