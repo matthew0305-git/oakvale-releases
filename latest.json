@@ -1,11 +1,11 @@
 {
-  "version": "0.9.1",
+  "version": "0.10.0",
   "shell": 2,
-  "notes": "Updates now arrive automatically. Retire outdated tools from the character screen; Export save in the pause menu.",
+  "notes": "A new look: refined medieval panels, item icons, and one tabbed menu for your pack, crafting, character, journal, map and settings.",
   "game": {
-    "url": "https://raw.githubusercontent.com/matthew0305-git/oakvale-releases/main/games/oakvale-0.9.1.html",
-    "sha256": "34d06d46ff6d9fe23a3f30c042110e0b3d9eb741cb527b71e6eb890dd0dcd633",
-    "size": 797160
+    "url": "https://raw.githubusercontent.com/matthew0305-git/oakvale-releases/main/games/oakvale-0.10.0.html",
+    "sha256": "7ded97131789bd2e74932e15c5b0cc611aa0f8ee0bcfca53f42accc88cd924d7",
+    "size": 818857
   },
   "page": "https://github.com/matthew0305-git/oakvale-releases"
 }
