@@ -1,0 +1,11 @@
+{
+  "version": "0.9.1",
+  "shell": 2,
+  "notes": "Updates now arrive automatically. Retire outdated tools from the character screen; Export save in the pause menu.",
+  "game": {
+    "url": "https://raw.githubusercontent.com/matthew0305-git/oakvale-releases/main/games/oakvale-0.9.1.html",
+    "sha256": "34d06d46ff6d9fe23a3f30c042110e0b3d9eb741cb527b71e6eb890dd0dcd633",
+    "size": 797160
+  },
+  "page": "https://github.com/matthew0305-git/oakvale-releases"
+}
